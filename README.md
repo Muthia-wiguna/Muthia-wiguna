@@ -11,8 +11,6 @@ I enjoy building web and mobile apps and turning data into useful insight.
 ![Android Studio](https://img.shields.io/badge/Android_Studio-0c2441?style=for-the-badge&logo=androidstudio&logoColor=d39b35)
 ![Git](https://img.shields.io/badge/Git-0c2441?style=for-the-badge&logo=git&logoColor=d39b35)
 
-## 📈 GitHub stats
-![Stats](https://github-readme-stats.vercel.app/api?username=Muthia-wiguna&show_icons=true&theme=dark&bg_color=0c2441&title_color=d39b35&icon_color=d39b35&text_color=ffffff&border_color=d39b35)
-
 ## 📫 Let's connect
-[LinkedIn]([link LinkedIn kamu]) · [Email]([email kamu])
+https://www.linkedin.com/in/muthia-wiguna-b638b6317/
+https://www.instagram.com/thia_ya01/
