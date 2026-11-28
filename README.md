@@ -65,22 +65,11 @@ I'm used to working in teams, and I'm active in student organizations and volunt
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Muthia-wiguna&show_icons=true&hide_border=false&border_color=d39b35&bg_color=0c2441&title_color=d39b35&icon_color=d39b35&text_color=ffffff" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muthia-wiguna&layout=compact&border_color=d39b35&bg_color=0c2441&title_color=d39b35&text_color=ffffff" alt="top languages" />
-
-</div>
-
----
-
 ## 📫 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0c2441?style=for-the-badge&logo=linkedin&logoColor=d39b35)](https://www.linkedin.com/in/GANTI-DENGAN-LINK-LINKEDIN-KAMU)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0c2441?style=for-the-badge&logo=linkedin&logoColor=d39b35)](https://www.linkedin.com/in/muthia-wiguna-b638b6317/)
 [![Email](https://img.shields.io/badge/Email-0c2441?style=for-the-badge&logo=gmail&logoColor=d39b35)](mailto:muthia.meli.112@student.esaunggul.ac.id)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:d39b35,100:0c2441&section=footer" alt="footer" />
