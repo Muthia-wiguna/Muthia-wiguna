@@ -70,6 +70,7 @@ I'm used to working in teams, and I'm active in student organizations and volunt
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0c2441?style=for-the-badge&logo=linkedin&logoColor=d39b35)](https://www.linkedin.com/in/muthia-wiguna-b638b6317/)
+[![Instagram](https://img.shields.io/badge/Instagram-0c2441?style=for-the-badge&logo=instagram&logoColor=d39b35)](https://www.instagram.com/thia_ya01/)
 [![Email](https://img.shields.io/badge/Email-0c2441?style=for-the-badge&logo=gmail&logoColor=d39b35)](mailto:muthia.meli.112@student.esaunggul.ac.id)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:d39b35,100:0c2441&section=footer" alt="footer" />
